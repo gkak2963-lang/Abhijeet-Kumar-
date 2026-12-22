@@ -1,0 +1,6 @@
+{
+  "name": "KidSpark",
+  "description": "Bilingual Hindi and English kids learning super app with adaptive quizzes, flashcards, coding grid, drawing studio, piano, tables lab, and an AI tutor with chat, assistant, and voice call.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KidSpark</string>
+    <string name="cd_brand_logo">KidSpark Logo</string>
+    <string name="cd_change_avatar">Change avatar</string>
+    <string name="cd_toggle_theme">Switch theme</string>
+    <string name="cd_toggle_sound">Toggle sound</string>
+    <string name="cd_hero_banner">KidSpark space learning adventure banner</string>
+    <string name="cd_sparky_avatar">Sparky AI learning buddy mascot</string>
+    <string name="cd_labs_banner">KidSpark creative learning labs illustration</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_clear_chat">Clear chat</string>
+    <string name="cd_speak_aloud">Speak aloud</string>
+    <string name="cd_mic_button">Speak to Sparky</string>
+    <string name="cd_end_call">End AI call</string>
+    <string name="cd_toggle_mute">Toggle microphone</string>
+    <string name="cd_toggle_speaker">Toggle voice output</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_labs">Labs</string>
+    <string name="nav_ai">Sparky AI</string>
+    <string name="nav_badges">Badges</string>
+    <string name="mic_permission_needed">Microphone permission helps you talk to Sparky during AI Calls. You can also type below!</string>
+    <string name="mic_permission_button">Allow Mic</string>
+</resources>
